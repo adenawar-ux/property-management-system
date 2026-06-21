@@ -1,0 +1,13 @@
+# 인증 정보
+auth.json
+
+# 개인 자산 데이터
+자산데이터.json
+자산데이터.json.bak
+종합자산포트폴리오.xlsx
+
+# Claude 로컬 설정
+.claude/
+
+# macOS
+.DS_Store
